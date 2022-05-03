@@ -1,4 +1,3 @@
-# Paperback-themes
 ### This is a repository containing all current Paperback themes and templates so you can make your own theme yourself.
 
 ---
