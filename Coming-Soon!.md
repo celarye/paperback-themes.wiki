@@ -1,0 +1,1 @@
+Parts of the current README will be moved to the GitHub Wiki with the Paperback Themes v0.8.0 Release.
